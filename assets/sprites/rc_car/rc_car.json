@@ -1,0 +1,121 @@
+{
+  "sprite": "rc_car",
+  "image": "rc_car.png",
+  "imageSize": {
+    "w": 96,
+    "h": 152
+  },
+  "notes": "Side frames face right (flipX mirrors for left). Pivot = between the wheels on the ground. Icon is the inventory picture (48x36). speed: pixels per second.",
+  "frames": {
+    "rc_car_side_idle_00": {
+      "x": 1,
+      "y": 1,
+      "w": 46,
+      "h": 36,
+      "pivot": {
+        "x": 23,
+        "y": 34
+      }
+    },
+    "rc_car_side_drive_00": {
+      "x": 49,
+      "y": 1,
+      "w": 46,
+      "h": 36,
+      "pivot": {
+        "x": 23,
+        "y": 34
+      }
+    },
+    "rc_car_side_drive_01": {
+      "x": 1,
+      "y": 39,
+      "w": 46,
+      "h": 36,
+      "pivot": {
+        "x": 23,
+        "y": 34
+      }
+    },
+    "rc_car_side_drive_02": {
+      "x": 49,
+      "y": 39,
+      "w": 46,
+      "h": 36,
+      "pivot": {
+        "x": 23,
+        "y": 34
+      }
+    },
+    "rc_car_side_drive_03": {
+      "x": 1,
+      "y": 77,
+      "w": 46,
+      "h": 36,
+      "pivot": {
+        "x": 23,
+        "y": 34
+      }
+    },
+    "rc_car_icon_00": {
+      "x": 1,
+      "y": 115,
+      "w": 48,
+      "h": 36,
+      "pivot": {
+        "x": 24,
+        "y": 18
+      }
+    }
+  },
+  "animations": {
+    "idle_right": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "rc_car_side_idle_00"
+      ]
+    },
+    "idle_left": {
+      "fps": 1,
+      "loop": true,
+      "flipX": true,
+      "frames": [
+        "rc_car_side_idle_00"
+      ]
+    },
+    "drive_right": {
+      "fps": 12,
+      "loop": true,
+      "flipX": false,
+      "speed": 60,
+      "frames": [
+        "rc_car_side_drive_00",
+        "rc_car_side_drive_01",
+        "rc_car_side_drive_02",
+        "rc_car_side_drive_03"
+      ]
+    },
+    "drive_left": {
+      "fps": 12,
+      "loop": true,
+      "flipX": true,
+      "speed": 60,
+      "frames": [
+        "rc_car_side_drive_00",
+        "rc_car_side_drive_01",
+        "rc_car_side_drive_02",
+        "rc_car_side_drive_03"
+      ]
+    },
+    "icon": {
+      "fps": 1,
+      "loop": false,
+      "flipX": false,
+      "frames": [
+        "rc_car_icon_00"
+      ]
+    }
+  }
+}

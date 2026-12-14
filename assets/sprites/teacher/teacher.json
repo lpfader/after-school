@@ -1,0 +1,77 @@
+{
+  "sprite": "teacher",
+  "image": "teacher.png",
+  "imageSize": {
+    "w": 78,
+    "h": 68
+  },
+  "notes": "pivot is the point between the feet. Front view only: she stands still by the entrance.",
+  "frames": {
+    "teacher_front_idle_00": {
+      "x": 1,
+      "y": 1,
+      "w": 24,
+      "h": 66,
+      "pivot": {
+        "x": 12,
+        "y": 64
+      }
+    },
+    "teacher_front_blink_00": {
+      "x": 27,
+      "y": 1,
+      "w": 24,
+      "h": 66,
+      "pivot": {
+        "x": 12,
+        "y": 64
+      }
+    },
+    "teacher_front_talk_00": {
+      "x": 53,
+      "y": 1,
+      "w": 24,
+      "h": 66,
+      "pivot": {
+        "x": 12,
+        "y": 64
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00",
+        "teacher_front_blink_00"
+      ]
+    },
+    "talk": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "teacher_front_talk_00",
+        "teacher_front_idle_00",
+        "teacher_front_talk_00",
+        "teacher_front_talk_00",
+        "teacher_front_idle_00",
+        "teacher_front_talk_00",
+        "teacher_front_idle_00",
+        "teacher_front_idle_00"
+      ]
+    }
+  }
+}

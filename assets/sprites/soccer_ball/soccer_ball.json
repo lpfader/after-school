@@ -1,0 +1,113 @@
+{
+  "sprite": "soccer_ball",
+  "image": "soccer_ball.png",
+  "imageSize": {
+    "w": 120,
+    "h": 38
+  },
+  "notes": "World frames are 12x12 (pivot = bottom centre, put it on the ground). Icon is the inventory picture (48x36). speed: pixels per second.",
+  "frames": {
+    "soccer_ball_world_idle_00": {
+      "x": 1,
+      "y": 1,
+      "w": 12,
+      "h": 12,
+      "pivot": {
+        "x": 6,
+        "y": 11
+      }
+    },
+    "soccer_ball_world_roll_00": {
+      "x": 15,
+      "y": 1,
+      "w": 12,
+      "h": 12,
+      "pivot": {
+        "x": 6,
+        "y": 11
+      }
+    },
+    "soccer_ball_world_roll_01": {
+      "x": 29,
+      "y": 1,
+      "w": 12,
+      "h": 12,
+      "pivot": {
+        "x": 6,
+        "y": 11
+      }
+    },
+    "soccer_ball_world_roll_02": {
+      "x": 43,
+      "y": 1,
+      "w": 12,
+      "h": 12,
+      "pivot": {
+        "x": 6,
+        "y": 11
+      }
+    },
+    "soccer_ball_world_roll_03": {
+      "x": 57,
+      "y": 1,
+      "w": 12,
+      "h": 12,
+      "pivot": {
+        "x": 6,
+        "y": 11
+      }
+    },
+    "soccer_ball_icon_00": {
+      "x": 71,
+      "y": 1,
+      "w": 48,
+      "h": 36,
+      "pivot": {
+        "x": 24,
+        "y": 18
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "soccer_ball_world_idle_00"
+      ]
+    },
+    "roll_right": {
+      "fps": 12,
+      "loop": true,
+      "flipX": false,
+      "speed": 40,
+      "frames": [
+        "soccer_ball_world_roll_00",
+        "soccer_ball_world_roll_01",
+        "soccer_ball_world_roll_02",
+        "soccer_ball_world_roll_03"
+      ]
+    },
+    "roll_left": {
+      "fps": 12,
+      "loop": true,
+      "flipX": false,
+      "speed": 40,
+      "frames": [
+        "soccer_ball_world_roll_03",
+        "soccer_ball_world_roll_02",
+        "soccer_ball_world_roll_01",
+        "soccer_ball_world_roll_00"
+      ]
+    },
+    "icon": {
+      "fps": 1,
+      "loop": false,
+      "flipX": false,
+      "frames": [
+        "soccer_ball_icon_00"
+      ]
+    }
+  }
+}

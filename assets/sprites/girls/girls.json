@@ -1,0 +1,209 @@
+{
+  "sprite": "girls",
+  "image": "girls.png",
+  "imageSize": {
+    "w": 168,
+    "h": 68
+  },
+  "notes": "Side view facing right. Pivot is under the feet. The game mirrors girl_b (flip) so the two face each other.",
+  "frames": {
+    "girl_a_side_idle_00": {
+      "x": 1,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_a_side_talk_00": {
+      "x": 29,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_a_side_pat_00": {
+      "x": 57,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_a_side_pat_01": {
+      "x": 85,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_a_side_doll_00": {
+      "x": 113,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_a_side_doll_01": {
+      "x": 141,
+      "y": 1,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_idle_00": {
+      "x": 1,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_talk_00": {
+      "x": 29,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_pat_00": {
+      "x": 57,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_pat_01": {
+      "x": 85,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_doll_00": {
+      "x": 113,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    },
+    "girl_b_side_doll_01": {
+      "x": 141,
+      "y": 35,
+      "w": 26,
+      "h": 32,
+      "pivot": {
+        "x": 11,
+        "y": 30
+      }
+    }
+  },
+  "animations": {
+    "girl_a_idle": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_a_side_idle_00"
+      ]
+    },
+    "girl_a_talk": {
+      "fps": 6,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_a_side_talk_00",
+        "girl_a_side_idle_00",
+        "girl_a_side_talk_00",
+        "girl_a_side_talk_00",
+        "girl_a_side_idle_00"
+      ]
+    },
+    "girl_a_pattycake": {
+      "fps": 3,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_a_side_pat_00",
+        "girl_a_side_pat_01"
+      ]
+    },
+    "girl_a_dolls": {
+      "fps": 2,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_a_side_doll_00",
+        "girl_a_side_doll_01"
+      ]
+    },
+    "girl_b_idle": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_b_side_idle_00"
+      ]
+    },
+    "girl_b_talk": {
+      "fps": 6,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_b_side_talk_00",
+        "girl_b_side_idle_00",
+        "girl_b_side_talk_00",
+        "girl_b_side_talk_00",
+        "girl_b_side_idle_00"
+      ]
+    },
+    "girl_b_pattycake": {
+      "fps": 3,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_b_side_pat_00",
+        "girl_b_side_pat_01"
+      ]
+    },
+    "girl_b_dolls": {
+      "fps": 2,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "girl_b_side_doll_00",
+        "girl_b_side_doll_01"
+      ]
+    }
+  }
+}

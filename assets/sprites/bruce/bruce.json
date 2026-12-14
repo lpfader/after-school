@@ -1,0 +1,239 @@
+{
+  "character": "bruce",
+  "image": "bruce.png",
+  "imageSize": {
+    "w": 182,
+    "h": 150
+  },
+  "frameSize": {
+    "w": 24,
+    "h": 48
+  },
+  "pivot": {
+    "x": 12,
+    "y": 46
+  },
+  "notes": "pivot is the point between the feet. flipX: mirror the frame horizontally. speed: pixels per second at 1x scale.",
+  "frames": {
+    "bruce_front_idle_00": {
+      "x": 1,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_front_blink_00": {
+      "x": 27,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_front_talk_00": {
+      "x": 53,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_front_walk_00": {
+      "x": 79,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_front_walk_01": {
+      "x": 105,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_back_idle_00": {
+      "x": 131,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_back_walk_00": {
+      "x": 157,
+      "y": 1,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_back_walk_01": {
+      "x": 1,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_side_idle_00": {
+      "x": 27,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_side_walk_00": {
+      "x": 53,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_side_walk_01": {
+      "x": 79,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_side_walk_02": {
+      "x": 105,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_side_walk_03": {
+      "x": 131,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_back_climb_00": {
+      "x": 157,
+      "y": 51,
+      "w": 24,
+      "h": 48
+    },
+    "bruce_back_climb_01": {
+      "x": 1,
+      "y": 101,
+      "w": 24,
+      "h": 48
+    }
+  },
+  "animations": {
+    "idle_front": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00",
+        "bruce_front_blink_00"
+      ]
+    },
+    "idle_back": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "bruce_back_idle_00"
+      ]
+    },
+    "idle_right": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "bruce_side_idle_00"
+      ]
+    },
+    "idle_left": {
+      "fps": 8,
+      "loop": true,
+      "flipX": true,
+      "frames": [
+        "bruce_side_idle_00"
+      ]
+    },
+    "walk_right": {
+      "fps": 10,
+      "loop": true,
+      "flipX": false,
+      "speed": 50,
+      "frames": [
+        "bruce_side_walk_00",
+        "bruce_side_walk_01",
+        "bruce_side_walk_02",
+        "bruce_side_walk_03"
+      ]
+    },
+    "walk_left": {
+      "fps": 10,
+      "loop": true,
+      "flipX": true,
+      "speed": 50,
+      "frames": [
+        "bruce_side_walk_00",
+        "bruce_side_walk_01",
+        "bruce_side_walk_02",
+        "bruce_side_walk_03"
+      ]
+    },
+    "walk_toward": {
+      "fps": 10,
+      "loop": true,
+      "flipX": false,
+      "speed": 33,
+      "frames": [
+        "bruce_front_walk_00",
+        "bruce_front_idle_00",
+        "bruce_front_walk_01",
+        "bruce_front_idle_00"
+      ]
+    },
+    "walk_away": {
+      "fps": 10,
+      "loop": true,
+      "flipX": false,
+      "speed": 33,
+      "frames": [
+        "bruce_back_walk_00",
+        "bruce_back_idle_00",
+        "bruce_back_walk_01",
+        "bruce_back_idle_00"
+      ]
+    },
+    "climb": {
+      "fps": 4,
+      "loop": true,
+      "flipX": false,
+      "speed": 22,
+      "frames": [
+        "bruce_back_climb_00",
+        "bruce_back_climb_01"
+      ]
+    },
+    "kick_right": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "bruce_side_walk_00"
+      ]
+    },
+    "kick_left": {
+      "fps": 1,
+      "loop": true,
+      "flipX": true,
+      "frames": [
+        "bruce_side_walk_00"
+      ]
+    },
+    "talk": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "bruce_front_talk_00",
+        "bruce_front_idle_00",
+        "bruce_front_talk_00",
+        "bruce_front_talk_00",
+        "bruce_front_idle_00",
+        "bruce_front_talk_00",
+        "bruce_front_idle_00",
+        "bruce_front_idle_00"
+      ]
+    }
+  }
+}

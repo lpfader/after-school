@@ -1,0 +1,60 @@
+{
+  "sprite": "ufo",
+  "image": "ufo.png",
+  "imageSize": {
+    "w": 123,
+    "h": 104
+  },
+  "notes": "Pivot is the centre of the saucer. The game scales it down as it zooms off.",
+  "frames": {
+    "ufo_side_fly_00": {
+      "x": 1,
+      "y": 1,
+      "w": 112,
+      "h": 50,
+      "pivot": {
+        "x": 56,
+        "y": 25
+      }
+    },
+    "ufo_side_fly_01": {
+      "x": 1,
+      "y": 53,
+      "w": 112,
+      "h": 50,
+      "pivot": {
+        "x": 56,
+        "y": 25
+      }
+    },
+    "ufo_world_part_00": {
+      "x": 115,
+      "y": 53,
+      "w": 7,
+      "h": 4,
+      "pivot": {
+        "x": 3,
+        "y": 3
+      }
+    }
+  },
+  "animations": {
+    "fly": {
+      "fps": 8,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "ufo_side_fly_00",
+        "ufo_side_fly_01"
+      ]
+    },
+    "part": {
+      "fps": 1,
+      "loop": true,
+      "flipX": false,
+      "frames": [
+        "ufo_world_part_00"
+      ]
+    }
+  }
+}
